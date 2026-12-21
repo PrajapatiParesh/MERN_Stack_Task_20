@@ -1,0 +1,505 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: white;
+}
+
+.imgServiceBookingApp {
+  width: 150px;
+  cursor: pointer;
+}
+
+.navbarLinks ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbarLinks ul li {
+  list-style: none;
+}
+
+.navbar ul li > a {
+  text-decoration: none;
+  color: #363636;
+}
+
+.username {
+  color: blue;
+  background-color: #d6f1ff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.hamburgerIcon,
+.hamburgerMenu {
+  display: none;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 65vh;
+}
+
+.divLeft,
+.divRight {
+  flex-basis: 40vw;
+}
+
+.divLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-weight: bold;
+}
+
+.mainHeading {
+  font-size: 2.5em;
+  color: #454545;
+}
+
+.mainSubHeading {
+  font-size: 2.5em;
+  color: #00ccff;
+}
+
+.mainDescription {
+  font-size: 0.8em;
+  color: #a7a7a7;
+}
+
+.btnBookServiceToday {
+  width: 60%;
+  border: 0;
+  background-color: #0051ff;
+  padding: 20px;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.imgLaundryService {
+  display: block;
+  object-fit: fill;
+  width: 75%;
+  justify-self: center;
+}
+
+.serviceOverview {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  background-color: #0051ff;
+  align-items: center;
+  height: 15vh;
+  font-weight: bold;
+  color: #161616;
+}
+
+.achievements {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.achievements p {
+  font-size: 1.5em;
+}
+
+.achievements p > span {
+  font-size: 0.6em;
+}
+
+.txtOurAchievements {
+  text-align: center;
+  font-size: 2em;
+}
+
+.divBookServices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 100vh;
+  background-color: #cfcfcf;
+}
+
+.serviceDetails,
+.cartDetails {
+  flex-basis: 40vw;
+  height: 92.5vh;
+}
+
+.serviceDetails {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.headingServiceDetails {
+  font-size: 2em;
+  font-weight: bold;
+  color: #454545;
+}
+
+.descServiceDetails {
+  font-size: 0.8em;
+  color: #a7a7a7;
+  font-weight: bold;
+}
+
+.itemDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  margin: 20px 0px;
+}
+
+.itemDetails p {
+  text-wrap: nowrap;
+  font-weight: bold;
+  color: #6b6b6b;
+}
+
+.itemDetails p img {
+  width: 15px;
+  padding-top: 5px;
+}
+
+.itemDetails p span {
+  color: blue;
+}
+
+.btnAddItem {
+  width: 120px;
+  padding: 5px;
+  border: 0px;
+  border-radius: 5px;
+  color: green;
+  background-color: #cbffcb;
+  font-weight: bold;
+}
+
+.btnRemoveItem {
+  width: 120px;
+  padding: 5px;
+  border: 0px;
+  border-radius: 5px;
+  color: red;
+  background-color: #ffcbcb;
+  font-weight: bold;
+}
+
+.infoServiceDetails {
+  color: blue;
+  margin: 20px 0px;
+}
+
+.divTableAddItems {
+  background-color: white;
+  border-radius: 5px;
+  height: 380px;
+}
+
+.tblAddItems {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.tblAddItems caption{
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.tblAddItems thead{
+    background-color: #cfcfcf;
+}
+
+
+td, th{
+    padding: 10px;
+    text-wrap: nowrap;
+}
+
+.tblAddItems thead tr th:nth-child(1),
+.tblAddItems tbody tr td:nth-child(1) {
+  text-align: center;
+}
+
+.totalAmount{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.divFormBookNow{
+    background-color: white;
+    padding: 10px;
+    margin: 10px 0px;
+    border-radius: 5px;
+    height: 36vh;
+}
+
+.divFormBookNow p{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.divFormBookNow form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.divFormBookNow form label{
+    display: block;
+}
+
+.divFormBookNow form input{
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #cfcfcf;
+}
+
+.emailPhoneNumber{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.inputPhoneNumber, .inputEmail{
+    width: 100%;
+}
+
+.btnBookNow{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 0px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+
+.frmWarningMessage{
+    color: red;
+    font-size: 1em !important;
+    padding: 10px;
+    text-align: center;
+    display: none;
+}
+
+.frmSuccessMessage{
+    color: green;
+    font-size: 1em !important;
+    padding: 10px;
+    text-align: center;
+    display: none;
+}
+
+.divQualityDescription{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+    margin: 50px 0px;
+    text-align: center;
+}
+
+.qualityImage{
+    width: 100px;
+    height: 100px;
+}
+
+.qualityTitle{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #454545;
+    margin: 10px 0px;
+}
+
+.qualityDesc{
+    font-size: 1em;
+    color: #a7a7a7;
+}
+
+.newsSubscription{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #0055ff;
+    margin: 50px 0px;
+    padding: 50px 0px;
+}
+
+.title{
+    font-size: 2.5em;
+    text-align: left;
+    color: white;
+    font-weight: bold;
+}
+
+.divSubcriptionForm{
+    width: 60%;
+}
+
+.frmSubscription input{
+    padding: 20px;
+    border: 0px;
+    border-radius: 5px;
+    background-color: #6c9dff;
+    color: white;
+    width: 25vw;
+}
+
+.frmSubscription input::placeholder{
+    color: white;
+}
+
+.btnSubscribe{
+    margin: 10px 0px;
+    width: 25vw;
+    border: 0px;
+    color: #6c9dff;
+    background-color: white;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px 0px;
+}
+
+.footer p{
+    text-wrap: wrap;
+}
+
+.footer a{
+    display: block;
+    text-decoration: none;
+    color: #a7a7a7;
+    padding: 5px 0px;
+}
+
+.titleFooter{
+    font-size: 1em;
+    font-weight: bold;
+    color: #454545;
+    padding: 20px 0px;
+}
+
+.descFooter{
+    color: #a7a7a7;
+    text-wrap: wrap;
+    width: 200px;
+    text-align: justify;
+}
+
+.followUs a>img{
+    width: 30px;
+}
+
+.followUs{
+    display: flex;
+    /* justify-content: flex-start; */
+    align-items: center;
+    gap: 10px;
+}
+
+/* Tablet View */
+@media (min-width: 768px) and (max-width: 1024px) {
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .navbarLinks,
+  .hamburgerMenu {
+    display: none;
+  }
+
+  .hamburgerIcon {
+    display: block;
+  }
+
+  .hamburgerIcon img {
+    width: 30px;
+  }
+
+  .hamburgerMenu {
+    position: absolute;
+    top: 90px;
+    width: 30vw;
+    right: 0;
+    height: 85vh;
+    background-color: rgb(81, 81, 81);
+    align-content: flex-start;
+    z-index: 1;
+    transition: width 1s ease-in;
+  }
+
+  .hamburgerMenu ul {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hamburgerMenu ul li {
+    list-style: none;
+    padding: 20px;
+  }
+
+  .hamburgerMenu ul li a {
+    color: white;
+  }
+
+  .container, .divBookServices, .divQualityDescription, .newsSubscription{
+    flex-direction: column;
+    height: auto;
+  }
+
+  .divLeft, .divRight{
+    flex-basis: auto;
+  }
+
+  .serviceOverview{
+    grid-template-columns: 100%;
+  }
+  .serviceDetails, .cartDetails {
+    flex-basis: auto;
+    height: auto;
+    width: 90%;
+    margin: 20px 0px;
+}
+
+.footer{
+    flex-direction: column;
+}
+
+.footer div{
+    justify-items: center;
+}
+  
+}
